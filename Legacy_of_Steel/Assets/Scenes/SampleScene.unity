@@ -17445,7 +17445,7 @@ GameObject:
   - component: {fileID: 666959388}
   - component: {fileID: 666959387}
   m_Layer: 0
-  m_Name: PlayerManager
+  m_Name: Player_Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -58731,6 +58731,7 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 666959388}
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1075408518}
@@ -58749,5 +58750,4 @@ SceneRoots:
   - {fileID: 661838822}
   - {fileID: 1849305396}
   - {fileID: 1296485714}
-  - {fileID: 666959388}
   - {fileID: 1530427711}
